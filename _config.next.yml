@@ -1,0 +1,56 @@
+scheme: Muse
+custom_file_path:
+  head: source/_data/head.njk
+menu:
+  home: /
+  categories: /categories/
+  tags: /tags/
+  archives: /archives/
+  项目: /projects/
+  about: /about/
+menu_settings:
+  icons: false
+  badges: false
+social:
+  GitHub: https://github.com/Mercyou || fab fa-github
+  RSS: /atom.xml || fa fa-rss
+sidebar:
+  display: hide
+  position: left
+avatar:
+  url: /seal.svg
+  rounded: false
+favicon:
+  small: /seal.svg
+  medium: /seal.svg
+  apple_touch_icon: /seal.svg
+  safari_pinned_tab: /seal.svg
+footer:
+  since: 2026
+  icon:
+    name: fa fa-feather
+    color: '#ae4734'
+  powered: false
+motion:
+  enable: false
+local_search:
+  enable: true
+  preload: false
+  top_n_per_article: 2
+post_meta:
+  item_text: false
+  updated_at:
+    enable: false
+symbols_count_time:
+  item_text_post: false
+  item_text_total: false
+back2top:
+  enable: true
+  scrollpercent: true
+reading_progress:
+  enable: true
+  color: '#ad4939'
+vendors:
+  plugins: local
+
+darkmode: false

@@ -1,0 +1,35 @@
+title: 摩西游记
+subtitle: 走过的路，读过的书，做过的小东西。
+description: 摩西游记，Mercyou 的个人博客。随笔、学习笔记和独立开发的小工具。
+author: Mercyou
+language: zh-CN
+timezone: Asia/Shanghai
+url: https://mercyou.github.io
+permalink: posts/:title/
+default_layout: post
+theme: next
+per_page: 8
+future: false
+updated_option: date
+category_map:
+  工具箱: tools
+  学习: study
+  随笔: notes
+  足迹: travel
+  复盘: review
+search:
+  path: search.xml
+  field: all
+  content: true
+feed:
+  type: atom
+  path: atom.xml
+  limit: 20
+  content: true
+symbols_count_time:
+  symbols: true
+  time: true
+  total_symbols: false
+  total_time: false
+  awl: 2
+  wpm: 300

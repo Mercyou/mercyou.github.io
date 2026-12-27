@@ -1,0 +1,37 @@
+/* 摩西游记 · 纸页 */
+:root{--ink:#172f46;--seal:#a34031;--paper:#faf7f0;--rule:#ded9ce;--serif:"Songti SC","STSong","Noto Serif CJK SC",SimSun,serif;--content-bg-color:var(--paper);--body-bg-color:var(--paper);--text-color:#343432;--link-color:var(--ink);--link-hover-color:var(--seal)}
+body{background:var(--paper);color:#343432;font-family:system-ui,"Microsoft YaHei",sans-serif}
+.headband{display:none}
+.header-inner,.main-inner,.footer-inner{width:min(760px,89vw)!important;margin:auto}
+.header-inner{padding:58px 0 39px}
+.site-meta .brand{background:none;color:var(--ink);padding:0}
+.site-title{font:700 42px/1.4 var(--serif);color:var(--ink);letter-spacing:.14em;display:inline-flex;align-items:center;gap:9px}
+.site-title:after{content:"";width:25px;height:25px;background:url(/seal.svg) center/contain no-repeat;transform:rotate(5deg)}
+.site-subtitle{color:#716d65;font:15px/1.8 var(--serif);letter-spacing:.08em;margin:9px auto 24px}
+.site-nav{border-block:1px solid var(--rule);padding:9px 0}
+.site-nav .menu{margin:0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px clamp(15px,3vw,34px)}
+.site-nav .menu .menu-item{margin:0}
+.site-nav .menu .menu-item a{font-size:15px;padding:2px 0;color:#454444;cursor:pointer}
+.site-nav .menu .menu-item a:hover,.site-nav .menu .menu-item a.menu-item-active{color:var(--seal);border-color:var(--seal)}
+.post-block,.main-inner,.header,.footer,.post-body{background:transparent}
+.post-header{text-align:left}
+.post-title,.posts-collapse .post-title,.post-body h2,.post-body h3,.collection-title{font-family:var(--serif);font-weight:700;color:var(--ink)}
+.post-title{font-size:29px;line-height:1.55;letter-spacing:.015em}
+.post-title-link{color:var(--ink)}
+.post-title-link:before{background:var(--seal)}
+.post-meta{color:#746e66;margin:9px 0 0;font-size:13px}
+.post-meta a{color:#746e66}
+.post-body{font-size:17px;line-height:2;overflow-wrap:anywhere;color:#343432}
+.post-body p{margin-bottom:1em}
+.post-body a{color:#225477;border-bottom:1px solid #93a4ac}
+.post-body a:hover{color:var(--seal)}
+.post-body h2{font-size:23px;margin:1.6em 0 .6em}
+.main .post-body{margin-top:22px}
+.post-button{text-align:left;margin-top:15px}
+.post-button .btn{font-size:15px;background:transparent;color:var(--seal);border:0;padding:0}
+.post-button .btn:hover{text-decoration:underline;background:transparent;color:var(--seal)}
+.post-eof{width:100%;height:1px;background:var(--rule);margin:36px auto}
+.footer{margin-top:52px}
+.footer-inner{border-top:1px solid var(--rule);padding:20px 0 36px;color:#746e66}
+.sidebar-toggle,.back-to-top{background:var(--ink)}
+@media(max-width:767px){.header-inner{padding:29px 0 23px}.site-title{font-size:33px}.site-title:after{height:21px;width:21px}.site-subtitle{font-size:13px;margin-bottom:16px}.site-nav .menu{gap:6px 15px}.site-nav .menu .menu-item a{font-size:14px}.post-title{font-size:23px}.post-body{font-size:16px}.post-eof{margin:27px auto}.main .post-body{margin-top:16px}.post-meta{font-size:12px}.main-inner{padding:0}.post-block{padding:0}.site-nav-toggle,.site-nav-search{color:var(--ink)}}
