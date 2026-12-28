@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>写作台 · 摩西游记</title><link rel="stylesheet" href="style.css"><link rel="icon" href="/seal.svg"></head>
+<body><header><a href="/" target="_blank" rel="noopener"><img src="/seal.svg" alt="">摩西游记</a><small>写作台</small><button id="auth">连接 GitHub</button></header>
+<main><aside><button class="primary" id="add">＋ 写文章</button><input type="search" id="filter" placeholder="搜索标题或正文" aria-label="搜索">
+<div id="list"></div></aside>
+<section><nav><button id="toggle">文章列表</button><span id="state" role="status"></span><button id="save">存草稿</button><button class="primary" id="publish">发布</button></nav>
+<div class="sheet"><input id="title" placeholder="文章标题" aria-label="标题">
+<div id="fields"><input id="category" list="cats" placeholder="分类" aria-label="分类"><datalist id="cats"><option>随笔</option><option>工具箱</option><option>学习</option><option>足迹</option><option>复盘</option></datalist><input id="tags" placeholder="标签，用逗号分隔" aria-label="标签"></div>
+<div class="bar"><button data-wrap="## ">标题</button><button data-wrap="**" title="加粗"><b>B</b></button><button data-wrap="> ">引用</button><button data-wrap="- ">列表</button><button id="link">链接</button><button id="image">图片</button><input id="file" type="file" hidden accept="image/png,image/jpeg,image/webp"><button id="more">摘要线</button><button id="view">预览</button></div>
+<textarea id="body" aria-label="正文" placeholder="从这里开始写。支持 Markdown，也可以直接粘贴图片。"></textarea>
+<article hidden id="preview"></article></div>
+<footer><small id="count"></small><button id="discard">放弃草稿</button><button id="remove">删除文章</button></footer>
+<p id="notice" role="alert"></p><small>草稿仅存于本浏览器，清除站点数据会丢失。提交后可在 <a href="https://github.com/Mercyou/mercyou.github.io/actions" target="_blank" rel="noopener">GitHub Actions ↗</a> 查看上线进度。</small></section></main>
+<dialog id="login"><h2>连接博客仓库</h2><p>写稿和预览无需登录。发布时请使用仅授权给本博客的令牌。</p>
+<ol><li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">创建 GitHub 细粒度令牌 ↗</a>，填写名称并设置有效期。</li><li>选择 Only select repositories，仅勾选 <b>mercyou.github.io</b>。</li><li>在 Repository permissions 中将 Contents 设为 Read and write，生成后粘贴到下方。</li></ol>
+<input type="password" id="token" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub 令牌"><p id="error"></p><small>令牌仅在当前页面内存中使用，刷新后失效。请勿发给他人。</small><nav><button id="cancel">取消</button><button id="connect" class="primary">连接</button></nav></dialog>
+<script src="yaml.js"></script><script src="markdown.js"></script><script src="clean.js"></script><script src="app.js"></script></body></html>
